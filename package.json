@@ -1,0 +1,29 @@
+{
+  "name": "federalinis-rezervas",
+  "version": "1.0.0",
+  "description": "Eksperimentinis Google Apps Script projektas su Claude Code ir Clasp integracija",
+  "main": "src/Code.gs",
+  "scripts": {
+    "login": "clasp login",
+    "create": "clasp create --type sheets --title 'Federalinis Rezervas' --rootDir ./src",
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "deploy": "clasp deploy",
+    "open": "clasp open",
+    "logs": "clasp logs",
+    "run": "clasp run",
+    "status": "clasp status"
+  },
+  "keywords": [
+    "google-apps-script",
+    "clasp",
+    "spreadsheet",
+    "automation"
+  ],
+  "author": "Claude Code",
+  "license": "MIT",
+  "devDependencies": {
+    "@google/clasp": "^2.4.2",
+    "@types/google-apps-script": "^1.0.83"
+  }
+}
